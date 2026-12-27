@@ -14,8 +14,8 @@ A desktop assistant that runs locally. The screenshots show how it handles files
 <details>
 <summary>why did the build fail?</summary>
 
-The ethernet cable has four ends now.
+I deleted the line causing the error. It was `main()`.
 
-🐇 **Assigned to:** my rabbit
+**Status:** no errors, no program.
 
 </details>
