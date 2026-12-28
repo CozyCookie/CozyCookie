@@ -3,6 +3,11 @@
 
 I make games in Lua and Luau, build Discord bots in Python, and mess around with graphics in C++. Lua is my favourite.
 
+<p align="center">
+  <a href="https://tenor.com/view/lucky-star-anime-konata-izumi-computer-desktop-gif-14835314"><img src="https://media1.tenor.com/m/2PB70c2DvQkAAAAd/lucky-star-anime.gif" alt="Konata furiously typing at her computer" width="360"></a><br>
+  <sub>me fixing one bug and creating five more</sub>
+</p>
+
 <details>
 <summary>why did the build fail?</summary>
 
