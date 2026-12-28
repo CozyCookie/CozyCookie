@@ -1,5 +1,5 @@
 
-## hey, i'm milas
+## hey, I'm Milas
 
 I make games in Lua and Luau, build Discord bots in Python, and mess around with graphics in C++. Lua is my favourite.
 
