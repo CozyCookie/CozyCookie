@@ -1,7 +1,7 @@
 
 ## hey, I'm Milas
 
-I make games in Lua and Luau, build Discord bots in Python, and mess around with graphics in C++. Lua is my favourite.
+I make games in Lua, build Discord bots in Python, and mess around with graphics in C++. Lua is my favourite.
 
 ### my game
 
