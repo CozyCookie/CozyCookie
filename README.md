@@ -5,7 +5,7 @@ I make games in Lua and Luau, build Discord bots in Python, and mess around with
 
 ### my game
 
-**[Sugarbound](https://ateurcookie.itch.io/sugarbound)** · Lua / LÖVE2D
+**[Sugarbound](https://ateurcookie.itch.io/sugarbound)** - Lua / LÖVE2D
 
 <p align="center">
   <a href="https://tenor.com/view/lucky-star-anime-konata-izumi-computer-desktop-gif-14835314"><img src="https://media1.tenor.com/m/2PB70c2DvQkAAAAd/lucky-star-anime.gif" alt="Konata furiously typing at her computer" width="360"></a><br>
