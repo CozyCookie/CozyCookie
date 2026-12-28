@@ -13,10 +13,8 @@ I make games in Lua, build Discord bots in Python, and mess around with graphics
 </p>
 
 <details>
-<summary>why did the build fail?</summary>
+<summary>click me</summary>
 
-I deleted the line causing the error. It was `main()`.
-
-**Status:** no errors, no program.
+hi
 
 </details>
